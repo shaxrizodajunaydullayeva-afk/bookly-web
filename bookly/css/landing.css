@@ -1,0 +1,68 @@
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.nav{position:sticky;top:0;z-index:20;background:rgba(24,37,31,.96);color:var(--ivory);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:1rem}
+.nav nav{display:flex;gap:1.5rem;align-items:center}
+.nav nav>a:not(.btn){color:var(--paper);text-decoration:none;font-size:.9rem}.nav nav>a:not(.btn):hover{color:var(--gold)}
+.burger{display:none}
+.hero{position:relative;overflow:hidden;color:var(--ivory);background:radial-gradient(circle at 75% 35%,rgba(112,47,61,.55),transparent 45%),radial-gradient(circle at 10% 90%,rgba(182,154,100,.18),transparent 40%),var(--forest)}
+.hero::after{content:"";position:absolute;inset:14px;border:1px solid var(--line);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;min-height:calc(100vh - 70px);padding:4rem 0}
+.hero h1{color:var(--ivory);font-size:clamp(2.6rem,6.4vw,5rem);line-height:1.05}
+.hero h1 em{color:var(--gold);font-weight:500}.hero .eyebrow,.dark .eyebrow{color:var(--gold)}
+.hero .lead{color:var(--paper);max-width:34rem;margin-bottom:2rem}
+.hero .actions .btn{padding:.95rem 1.7rem;animation:rise-in .8s both}.hero .actions .btn:nth-child(2){animation-delay:.15s}
+.hero-art{position:relative;height:460px}
+.float{position:absolute;width:190px;animation:float 6s ease-in-out infinite}
+.float:nth-child(1){left:3%;top:60px;rotate:-9deg}
+.float:nth-child(2){left:34%;top:20px;width:210px;z-index:2;animation-delay:-2s}
+.float:nth-child(3){right:0;top:130px;rotate:10deg;width:170px;animation-delay:-4s}
+.stats{background:var(--brown);color:var(--ivory)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0;text-align:center}
+.stats b{display:block;font:700 2.6rem var(--head);color:var(--gold)}
+section.block{padding:5rem 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.genre{text-align:center;cursor:pointer;font:inherit;transition:.25s;color:inherit}
+.genre:hover{transform:translateY(-6px);background:var(--forest);color:var(--ivory)}.genre:hover h3{color:var(--gold)}
+.genre span{font-size:2rem}
+.dark{background:var(--forest);color:var(--ivory)}.dark h2,.dark h3{color:var(--ivory)}
+.dark .card{background:rgba(240,232,216,.06)}
+.step b{font:italic 3rem var(--alt);color:var(--gold)}
+.promo{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.quiz-demo button{display:block;width:100%;text-align:left;margin:.5rem 0;padding:.7rem 1rem;border:1px solid var(--line);background:#fffaf0;border-radius:3px;cursor:pointer;font:inherit;color:var(--ink)}
+.quiz-demo button.right{background:#dbe6d3;border-color:#5f8050}.quiz-demo button.wrong{background:#efd3cd;border-color:#a0493c}
+blockquote{margin:0;font:italic 1.3rem var(--alt)}blockquote+p{margin:1rem 0 0;font-weight:600;font-size:.85rem}
+.cta{background:linear-gradient(135deg,var(--wine),#3f1a23);color:var(--ivory);text-align:center;padding:5rem 0}.cta h2{color:var(--ivory)}
+footer{background:#101a15;color:var(--paper);padding:4rem 0 1.5rem;font-size:.9rem}
+footer h4{color:var(--gold)}footer a:not(.logo){color:var(--paper);text-decoration:none;display:block;margin:.35rem 0}footer a:hover{color:var(--gold)!important}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:2rem}
+.social{display:flex;gap:.6rem}.social button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--gold);cursor:pointer;display:grid;place-items:center}
+.social svg{width:18px;height:18px;fill:currentColor}
+.copy{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.2rem;text-align:center}
+@keyframes rise-in{from{opacity:0;transform:translateY(20px)}}
+@media(max-width:900px){
+  .hero .wrap,.promo{grid-template-columns:1fr}.hero-art{height:330px;max-width:440px;width:100%;margin:0 auto}
+  .float{width:130px}.float:nth-child(2){width:150px}.float:nth-child(3){width:120px}
+  .stats .wrap{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}
+  .burger{display:block;color:var(--ivory)}
+  .nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--forest);padding:1.2rem}
+  .nav nav.open{display:flex}
+}
+@media(max-width:560px){.foot{grid-template-columns:1fr}}
+
+/* Kirish va test sahifalari */
+.auth{min-height:100vh;display:grid;grid-template-columns:1fr 1.1fr}
+.auth aside{background:radial-gradient(circle at 30% 70%,rgba(112,47,61,.6),transparent 55%),var(--forest);color:var(--ivory);padding:3rem;display:flex;flex-direction:column;justify-content:space-between}
+.auth aside h2{color:var(--ivory);font-size:2.6rem}
+.auth main{display:grid;place-items:center;padding:2rem 1.2rem}
+.auth form,.auth .panel{width:min(420px,100%)}
+@media(max-width:800px){.auth{grid-template-columns:1fr}.auth aside{padding:1.5rem}.auth aside div,.auth aside small{display:none}}
+.onboard{min-height:100vh;background-color:var(--forest);padding:2rem 1rem}
+.onboard .sheet{max-width:780px;margin:0 auto;background:var(--ivory);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;padding:clamp(1.2rem,4vw,3rem);border-radius:2px}
+.slide{animation:slide .35s ease}
+.choices{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin:1.2rem 0}
+.choice{display:flex;gap:.7rem;align-items:center;text-align:left;padding:.85rem 1rem;background:#fffaf0;border:1px solid var(--line);border-radius:3px;cursor:pointer;font:inherit;color:var(--ink);transition:.18s}
+.choice:hover{border-color:var(--wine);transform:translateY(-2px)}
+.choice.on{background:var(--wine);border-color:var(--wine);color:var(--ivory)}
+.review{border-left:4px solid #5f8050;padding:.4rem 0 .4rem 1rem;margin:1rem 0}.review.bad{border-color:#a0493c}
+.seal{width:110px;height:110px;margin:0 auto 1rem;border-radius:50%;display:grid;place-items:center;font-size:3rem;background:var(--forest);border:3px double var(--gold);animation:pop .7s ease}
+@media(max-width:900px){.hero .wrap{width:84vw}}
